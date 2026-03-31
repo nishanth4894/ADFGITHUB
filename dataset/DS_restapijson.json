@@ -1,0 +1,19 @@
+{
+	"name": "DS_restapijson",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_restapijson",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "outputmultiplefiles"
+			}
+		},
+		"schema": {}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

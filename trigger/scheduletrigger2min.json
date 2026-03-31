@@ -1,0 +1,24 @@
+{
+	"name": "scheduletrigger2min",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "PL_AZSQL_2_ADLS",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 2,
+				"startTime": "2026-03-25T15:34:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}

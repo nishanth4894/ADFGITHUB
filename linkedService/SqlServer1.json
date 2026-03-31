@@ -1,0 +1,16 @@
+{
+	"name": "SqlServer1",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"connectionString": "integrated security=False;data source=DESKTOP-GMD26J4\\SQLEXPRESS;initial catalog=ADFBatch10DB;user id=ADFBatch10user",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI4ZGQ4NjY2Ny1mZjA5LTRjYTgtYjRkNC0wYmIxNDUyZGU2ZmIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Self-hostedIR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

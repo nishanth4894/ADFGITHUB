@@ -1,0 +1,9 @@
+{
+	"name": "ADFdevfinanceADEMar2026",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8f6b9c95-92ae-4f10-9bcb-ead879cb3a77",
+		"tenantId": "81568207-70b8-4352-9ce0-3acdac453765"
+	}
+}

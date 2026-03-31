@@ -1,0 +1,25 @@
+{
+	"name": "Scheduletrigger_1min",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "PL_validation",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 1,
+				"startTime": "2026-03-11T18:00:00",
+				"endTime": "2026-03-12T06:05:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}

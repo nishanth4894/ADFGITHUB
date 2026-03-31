@@ -1,0 +1,445 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "ADFdevfinanceADEMar2026"
+		},
+		"ADLS_LS_FOREACH_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ADLS_LS_FOREACH'"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage1'"
+		},
+		"AzureDataLakeStorage2_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage2'"
+		},
+		"AzureDataLakeStorage3_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage3'"
+		},
+		"LS_ADLS_CSVFILES_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ADLS_CSVFILES'"
+		},
+		"LS_BLOB_EXCEL_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'LS_BLOB_EXCEL'"
+		},
+		"LS_FOREACH_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_FOREACH'"
+		},
+		"LS_FOREACHOP_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_FOREACHOP'"
+		},
+		"LS_ONPREM_SQL_PAR_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ONPREM_SQL_PAR'"
+		},
+		"LS_PARQUET_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_PARQUET'"
+		},
+		"LS_Restparquet_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_Restparquet'"
+		},
+		"LS_adls_csv_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_adls_csv'"
+		},
+		"LS_generic_csv_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_generic_csv'"
+		},
+		"LS_lookp_csv_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_lookp_csv'"
+		},
+		"LS_multiplecsv_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_multiplecsv'"
+		},
+		"LS_mutiplefiles_parquet_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_mutiplefiles_parquet'"
+		},
+		"LS_restapijson_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_restapijson'"
+		},
+		"SqlServer1_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'SqlServer1'"
+		},
+		"SqlServer_adventureworks_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'SqlServer_adventureworks'"
+		},
+		"ls_excel_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ls_excel'"
+		},
+		"ADLS_LS_FOREACH_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage3_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureKeyVault_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://keyvaultmar26.vault.azure.net/"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://keyvaultprojectdatamar26.vault.azure.net/"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "sqlserverademar26.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "testdata"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "admindata"
+		},
+		"LS_ADLS_CSVFILES_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_AZ_SQL_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "nishanthmar26server.database.windows.net"
+		},
+		"LS_AZ_SQL_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adfpracticedb"
+		},
+		"LS_AZ_SQL_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "nishanthmar26"
+		},
+		"LS_FOREACH_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_FOREACHOP_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_ONPREM_SQL_PAR_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_PARQUET_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"LS_Restapi_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_Restparquet_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_adls_csv_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"LS_generic_csv_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_lookp_csv_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_multiplecsv_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"LS_mutiplefiles_parquet_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_restapijson_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"SqlServer_adventureworks_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-GMD26J4\\SQLEXPRESS"
+		},
+		"SqlServer_adventureworks_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2022"
+		},
+		"SqlServer_adventureworks_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Batch10user"
+		},
+		"ls_excel_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "ADFdevfinanceADEMar2026_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"ADLS_LS_FOREACH_accountKey": {
+						"value": "[parameters('ADLS_LS_FOREACH_accountKey')]"
+					},
+					"AzureDataLakeStorage1_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage1_accountKey')]"
+					},
+					"AzureDataLakeStorage2_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage2_accountKey')]"
+					},
+					"AzureDataLakeStorage3_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage3_accountKey')]"
+					},
+					"LS_ADLS_CSVFILES_accountKey": {
+						"value": "[parameters('LS_ADLS_CSVFILES_accountKey')]"
+					},
+					"LS_BLOB_EXCEL_connectionString": {
+						"value": "[parameters('LS_BLOB_EXCEL_connectionString')]"
+					},
+					"LS_FOREACH_accountKey": {
+						"value": "[parameters('LS_FOREACH_accountKey')]"
+					},
+					"LS_FOREACHOP_accountKey": {
+						"value": "[parameters('LS_FOREACHOP_accountKey')]"
+					},
+					"LS_ONPREM_SQL_PAR_accountKey": {
+						"value": "[parameters('LS_ONPREM_SQL_PAR_accountKey')]"
+					},
+					"LS_PARQUET_accountKey": {
+						"value": "[parameters('LS_PARQUET_accountKey')]"
+					},
+					"LS_Restparquet_accountKey": {
+						"value": "[parameters('LS_Restparquet_accountKey')]"
+					},
+					"LS_adls_csv_accountKey": {
+						"value": "[parameters('LS_adls_csv_accountKey')]"
+					},
+					"LS_generic_csv_accountKey": {
+						"value": "[parameters('LS_generic_csv_accountKey')]"
+					},
+					"LS_lookp_csv_accountKey": {
+						"value": "[parameters('LS_lookp_csv_accountKey')]"
+					},
+					"LS_multiplecsv_accountKey": {
+						"value": "[parameters('LS_multiplecsv_accountKey')]"
+					},
+					"LS_mutiplefiles_parquet_accountKey": {
+						"value": "[parameters('LS_mutiplefiles_parquet_accountKey')]"
+					},
+					"LS_restapijson_accountKey": {
+						"value": "[parameters('LS_restapijson_accountKey')]"
+					},
+					"ADLS_LS_FOREACH_properties_typeProperties_url": {
+						"value": "[parameters('ADLS_LS_FOREACH_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorage1_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage1_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorage2_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage2_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorage3_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage3_properties_typeProperties_url')]"
+					},
+					"AzureKeyVault_properties_typeProperties_baseUrl": {
+						"value": "[parameters('AzureKeyVault_properties_typeProperties_baseUrl')]"
+					},
+					"AzureKeyVault1_properties_typeProperties_baseUrl": {
+						"value": "[parameters('AzureKeyVault1_properties_typeProperties_baseUrl')]"
+					},
+					"LS_ADLS_CSVFILES_properties_typeProperties_url": {
+						"value": "[parameters('LS_ADLS_CSVFILES_properties_typeProperties_url')]"
+					},
+					"LS_FOREACH_properties_typeProperties_url": {
+						"value": "[parameters('LS_FOREACH_properties_typeProperties_url')]"
+					},
+					"LS_FOREACHOP_properties_typeProperties_url": {
+						"value": "[parameters('LS_FOREACHOP_properties_typeProperties_url')]"
+					},
+					"LS_ONPREM_SQL_PAR_properties_typeProperties_url": {
+						"value": "[parameters('LS_ONPREM_SQL_PAR_properties_typeProperties_url')]"
+					},
+					"LS_PARQUET_properties_typeProperties_url": {
+						"value": "[parameters('LS_PARQUET_properties_typeProperties_url')]"
+					},
+					"LS_Restapi_properties_typeProperties_url": {
+						"value": "[parameters('LS_Restapi_properties_typeProperties_url')]"
+					},
+					"LS_Restparquet_properties_typeProperties_url": {
+						"value": "[parameters('LS_Restparquet_properties_typeProperties_url')]"
+					},
+					"LS_adls_csv_properties_typeProperties_url": {
+						"value": "[parameters('LS_adls_csv_properties_typeProperties_url')]"
+					},
+					"LS_generic_csv_properties_typeProperties_url": {
+						"value": "[parameters('LS_generic_csv_properties_typeProperties_url')]"
+					},
+					"LS_lookp_csv_properties_typeProperties_url": {
+						"value": "[parameters('LS_lookp_csv_properties_typeProperties_url')]"
+					},
+					"LS_multiplecsv_properties_typeProperties_url": {
+						"value": "[parameters('LS_multiplecsv_properties_typeProperties_url')]"
+					},
+					"LS_mutiplefiles_parquet_properties_typeProperties_url": {
+						"value": "[parameters('LS_mutiplefiles_parquet_properties_typeProperties_url')]"
+					},
+					"LS_restapijson_properties_typeProperties_url": {
+						"value": "[parameters('LS_restapijson_properties_typeProperties_url')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "ADFdevfinanceADEMar2026_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"ls_excel_accountKey": {
+						"value": "[parameters('ls_excel_accountKey')]"
+					},
+					"ls_excel_properties_typeProperties_url": {
+						"value": "[parameters('ls_excel_properties_typeProperties_url')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'ADFdevfinanceADEMar2026_ArmTemplate_0')]"
+			]
+		},
+		{
+			"name": "ADFdevfinanceADEMar2026_ArmTemplate_2",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_2.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"SqlServer1_connectionString": {
+						"value": "[parameters('SqlServer1_connectionString')]"
+					},
+					"SqlServer_adventureworks_password": {
+						"value": "[parameters('SqlServer_adventureworks_password')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabase1_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabase1_properties_typeProperties_userName')]"
+					},
+					"LS_AZ_SQL_properties_typeProperties_server": {
+						"value": "[parameters('LS_AZ_SQL_properties_typeProperties_server')]"
+					},
+					"LS_AZ_SQL_properties_typeProperties_database": {
+						"value": "[parameters('LS_AZ_SQL_properties_typeProperties_database')]"
+					},
+					"LS_AZ_SQL_properties_typeProperties_userName": {
+						"value": "[parameters('LS_AZ_SQL_properties_typeProperties_userName')]"
+					},
+					"SqlServer_adventureworks_properties_typeProperties_server": {
+						"value": "[parameters('SqlServer_adventureworks_properties_typeProperties_server')]"
+					},
+					"SqlServer_adventureworks_properties_typeProperties_database": {
+						"value": "[parameters('SqlServer_adventureworks_properties_typeProperties_database')]"
+					},
+					"SqlServer_adventureworks_properties_typeProperties_userName": {
+						"value": "[parameters('SqlServer_adventureworks_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'ADFdevfinanceADEMar2026_ArmTemplate_1')]"
+			]
+		},
+		{
+			"name": "ADFdevfinanceADEMar2026_ArmTemplate_3",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_3.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'ADFdevfinanceADEMar2026_ArmTemplate_2')]"
+			]
+		}
+	]
+}

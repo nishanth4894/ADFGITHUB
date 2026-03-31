@@ -1,0 +1,162 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "ADFdevfinanceADEMar2026"
+		},
+		"ADLS_LS_FOREACH_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage2_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage3_accountKey": {
+			"value": ""
+		},
+		"LS_ADLS_CSVFILES_accountKey": {
+			"value": ""
+		},
+		"LS_BLOB_EXCEL_connectionString": {
+			"value": ""
+		},
+		"LS_FOREACH_accountKey": {
+			"value": ""
+		},
+		"LS_FOREACHOP_accountKey": {
+			"value": ""
+		},
+		"LS_ONPREM_SQL_PAR_accountKey": {
+			"value": ""
+		},
+		"LS_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_Restparquet_accountKey": {
+			"value": ""
+		},
+		"LS_adls_csv_accountKey": {
+			"value": ""
+		},
+		"LS_generic_csv_accountKey": {
+			"value": ""
+		},
+		"LS_lookp_csv_accountKey": {
+			"value": ""
+		},
+		"LS_multiplecsv_accountKey": {
+			"value": ""
+		},
+		"LS_mutiplefiles_parquet_accountKey": {
+			"value": ""
+		},
+		"LS_restapijson_accountKey": {
+			"value": ""
+		},
+		"SqlServer1_connectionString": {
+			"value": ""
+		},
+		"SqlServer_adventureworks_password": {
+			"value": ""
+		},
+		"ls_excel_accountKey": {
+			"value": ""
+		},
+		"ADLS_LS_FOREACH_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage3_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://keyvaultmar26.vault.azure.net/"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://keyvaultprojectdatamar26.vault.azure.net/"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "sqlserverademar26.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "testdata"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "admindata"
+		},
+		"LS_ADLS_CSVFILES_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_AZ_SQL_properties_typeProperties_server": {
+			"value": "nishanthmar26server.database.windows.net"
+		},
+		"LS_AZ_SQL_properties_typeProperties_database": {
+			"value": "adfpracticedb"
+		},
+		"LS_AZ_SQL_properties_typeProperties_userName": {
+			"value": "nishanthmar26"
+		},
+		"LS_FOREACH_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_FOREACHOP_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_ONPREM_SQL_PAR_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"LS_Restapi_properties_typeProperties_url": {
+			"value": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_Restparquet_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_adls_csv_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"LS_generic_csv_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_lookp_csv_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_multiplecsv_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"LS_mutiplefiles_parquet_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"LS_restapijson_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net/"
+		},
+		"SqlServer_adventureworks_properties_typeProperties_server": {
+			"value": "DESKTOP-GMD26J4\\SQLEXPRESS"
+		},
+		"SqlServer_adventureworks_properties_typeProperties_database": {
+			"value": "AdventureWorks2022"
+		},
+		"SqlServer_adventureworks_properties_typeProperties_userName": {
+			"value": "Batch10user"
+		},
+		"ls_excel_properties_typeProperties_url": {
+			"value": "https://adlsdevfinanceademar.dfs.core.windows.net"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}

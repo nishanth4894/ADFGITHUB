@@ -1,0 +1,21 @@
+{
+	"name": "LS_SQL_SERVER_LKUP",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-GMD26J4\\SQLEXPRESS",
+			"database": "RetailDWdev",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "Batch10user",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI5YjlmNTA4Yy1lZDJiLTQ0ZjgtOWJjMS0zNmJiZjhkMTVhYzgiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Self-hostedIR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
